@@ -1,0 +1,57 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a1a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2a2a2a;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#4a90e2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#357abd;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bgGradient)"/>
+  
+  <!-- Title -->
+  <text x="600" y="200" font-family="Arial, sans-serif" font-size="80" font-weight="bold" text-anchor="middle" fill="url(#textGradient)">
+    HIDE ZONE
+  </text>
+  
+  <!-- Subtitle -->
+  <text x="600" y="280" font-family="Arial, sans-serif" font-size="36" text-anchor="middle" fill="#e0e0e0">
+    Multiplayer Prop Hunt Game
+  </text>
+  
+  <!-- Game mechanics icons -->
+  <g transform="translate(300, 350)">
+    <!-- Hunter icon -->
+    <circle cx="0" cy="0" r="40" fill="#4a90e2" opacity="0.8"/>
+    <text x="0" y="10" font-family="Arial, sans-serif" font-size="40" text-anchor="middle" fill="#fff">🎯</text>
+    <text x="0" y="80" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#e0e0e0">Охотник</text>
+  </g>
+  
+  <g transform="translate(600, 350)">
+    <!-- Roulette icon -->
+    <circle cx="0" cy="0" r="40" fill="#ff9800" opacity="0.8"/>
+    <text x="0" y="10" font-family="Arial, sans-serif" font-size="40" text-anchor="middle" fill="#fff">🎰</text>
+    <text x="0" y="80" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#e0e0e0">Рулетка</text>
+  </g>
+  
+  <g transform="translate(900, 350)">
+    <!-- Hide icon -->
+    <circle cx="0" cy="0" r="40" fill="#28a745" opacity="0.8"/>
+    <text x="0" y="10" font-family="Arial, sans-serif" font-size="40" text-anchor="middle" fill="#fff">🫥</text>
+    <text x="0" y="80" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#e0e0e0">Прятки</text>
+  </g>
+  
+  <!-- Call to action -->
+  <text x="600" y="530" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#4a90e2">
+    Играй бесплатно в Steam!
+  </text>
+  
+  <!-- Website URL -->
+  <text x="600" y="580" font-family="Arial, sans-serif" font-size="20" text-anchor="middle" fill="#999">
+    hidezonetest.ru
+  </text>
+</svg>
